@@ -1,0 +1,66 @@
+# ==============================================================================
+# Auto-Generated .gitignore (Curated Software & AI Exclusions)
+# Generated via `frankenreview --gitignore`
+# ==============================================================================
+
+# --- Dependencies & Environments ---
+node_modules/
+venv/
+.venv/
+env/
+site-packages/
+Pods/
+DerivedData/
+.gradle/
+target/
+
+# --- Caches & Build Output ---
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.cache/
+build/
+dist/
+coverage/
+.next/
+.nuxt/
+out/
+
+# --- Compiled Binaries ---
+*.pyc
+*.so
+*.dll
+*.dylib
+*.exe
+*.bin
+*.wasm
+*.class
+*.o
+*.a
+
+# --- OS & IDE Metadata ---
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+
+# --- Secrets & Credentials ---
+.env*
+credentials.json
+service_account.json
+secrets.yaml
+id_rsa
+id_dsa
+id_ed25519
+*.pem
+*.key
+
+# --- AI & Frankenreview Workspaces ---
+.frankenreview/
+.aider*
+.kiro/
+dumps/
+context/
+last_response_dump.html
